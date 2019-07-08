@@ -1,1 +1,0 @@
-This guide is going to help you with building a SwarmboTron robot
