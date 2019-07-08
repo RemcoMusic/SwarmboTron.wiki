@@ -1,3 +1,6 @@
 #### Introduction
 [Getting started](https://github.com/RemcoMusic/Server-application/wiki)
 #### Building Robots
+[Parts list](https://github.com/RemcoMusic/Server-application/wiki/Parts-list)
+[3D Prints](https://github.com/RemcoMusic/Server-application/wiki/3D-Prints)
+[PCB](https://github.com/RemcoMusic/Server-application/wiki/PCB)
