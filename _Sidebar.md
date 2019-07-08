@@ -6,3 +6,5 @@
 [3D Prints](https://github.com/RemcoMusic/Server-application/wiki/3D-Prints)  
 [PCB](https://github.com/RemcoMusic/Server-application/wiki/PCB)  
 #### Developer environment
+[Installing QT Framework](https://github.com/RemcoMusic/Server-application/wiki/QT-Framework)  
+[Installing OpenVB](https://github.com/RemcoMusic/Server-application/wiki/OpenCV-in-the-QT-Framework)  
