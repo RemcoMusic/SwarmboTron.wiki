@@ -25,7 +25,7 @@ Once you got all the components including the PCB. You can solder every componen
 Now it is time to start programming the PCB.
 1. Connect the FTDI to the PCB (Insert photo)
 2. Download the [robot code](https://github.com/RemcoMusic/Server-application)
-3. Download & Install[Visual Studio Code(VSC)](https://code.visualstudio.com/)
+3. Download & Install [Visual Studio Code(VSC)](https://code.visualstudio.com/)
 4. Install the PlatformIO extension through VSC
 5. Make sure you have opened the extension
 6. Install the Fastled library for all projects
