@@ -18,3 +18,17 @@ For this robot you will need the following list of components:
 Some parts are required for the PCB that we made for this robot. We will tell a bit more about the PCB we created later on in this guide.
 
 For a more detailed explanation go [this](https://github.com/RemcoMusic/Server-application/wiki/Parts-list) page
+
+## Step 2 - Programming PCB
+Once you got all the components including the PCB. You can solder every component on the PCB that needs to be directly soldered to it. For a more detailed look on the PCB go to [this](https://github.com/RemcoMusic/Server-application/wiki/PCB) page
+
+Now it is time to start programming the PCB.
+1. Connect the FTDI to the PCB (Insert photo)
+2. Download the [robot code](https://github.com/RemcoMusic/Server-application)
+3. Download & Install[Visual Studio Code(VSC)](https://code.visualstudio.com/)
+4. Install the PlatformIO extension through VSC
+5. Make sure you have opened the extension
+6. Install the Fastled library for all projects
+7. Open the project you have downloaded from GitHub (PlatformIO will recognize it as a project)
+8. Build the project and make sure there are no errors
+9. Now you can upload the code to the PCB
