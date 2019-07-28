@@ -37,3 +37,6 @@ But these components are also needed for the robot to function.
 
 ***Roll of filament**  
 You will need to make various 3D prints and maybe make some extra depending on your 3D printer so keep in mind that you will need some filament to create this robot.
+
+**Note**  
+You could choose to use a motor with a higher RPM but we chose this RPM so that the robot is a bit more accurate and also the computer vision could keep it up with the refresh rate of 30 FPS.
