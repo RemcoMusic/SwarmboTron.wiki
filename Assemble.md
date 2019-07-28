@@ -1,4 +1,4 @@
-# Assamble
+# Assemble
 
 This guide will explain on how to make a robot that we used for this project.  
 You will have to follow the following steps to create the robot.
@@ -32,3 +32,19 @@ Now it is time to start programming the PCB.
 7. Open the project you have downloaded from GitHub (PlatformIO will recognize it as a project)
 8. Build the project and make sure there are no errors
 9. Now you can upload the code to the PCB
+
+## Step 3 - Print 3D parts
+The robot is made out of 3D prints.  
+For a detailed explanation on how it is made go to [this](https://github.com/RemcoMusic/Server-application/wiki/3D-Prints) page
+
+You will need to have these parts ready:
+
+* Top
+* Buttom
+* LED-Ring holder
+* Wheels
+
+## Step 4 - Final Assemble
+Here is a short video on how to robot is put together.
+
+**Insert Video**
