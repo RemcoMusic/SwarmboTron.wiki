@@ -18,6 +18,3 @@ For this robot you will need the following list of components:
 Some parts are required for the PCB that we made for this robot. We will tell a bit more about the PCB we created later on in this guide.
 
 For a more detailed explanation go [this](https://github.com/RemcoMusic/Server-application/wiki/Parts-list) page
-
-**Note**  
-You could choose to use a motor with a higher RPM but we chose this RPM so that the robot is a bit more accurate and also the computer vision could keep it up with the refresh rate of 30 FPS.
