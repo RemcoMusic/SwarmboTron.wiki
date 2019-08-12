@@ -7,3 +7,5 @@ To install the Qt framework it is fairly simple. You will only need to follow th
 
 ***Tip**  
 Make sure you install Qt on the default location, otherwise it can give some irritation errors when you try to compile the first simple sample you set up. 
+
+## Next step -> [Install OpenCV](https://github.com/RemcoMusic/SwarmboTron/wiki/OpenCV-in-the-QT-Framework)
